@@ -1,0 +1,2 @@
+Please add your resume.pdf file to this public folder.
+The resume download button in the Hero section will link to /resume.pdf
